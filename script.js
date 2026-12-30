@@ -1,4 +1,3 @@
-
 // Mobile Navigation
 const toggle = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".nav-links");
@@ -46,7 +45,7 @@ if ("IntersectionObserver" in window) {
         }
       });
     },
-    { threshold: 0.12 }
+    { threshold: 0.12 },
   );
 
   revealItems.forEach((item) => observer.observe(item));
