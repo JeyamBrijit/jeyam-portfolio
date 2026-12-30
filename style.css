@@ -4,7 +4,8 @@
 @media(max-width:560px){.site-shell{padding:0 20px 18px;border-width:4px}.topbar{height:65px}.menu-toggle{display:flex;flex-direction:column;gap:4px;background:none;border:0;padding:7px}.menu-toggle i{width:21px;height:2px;background:#eee}.nav-links{display:none;position:absolute;z-index:10;top:60px;left:10px;right:10px;padding:18px;background:#202021;border:1px solid #444;border-radius:7px;flex-direction:column;align-items:flex-start}.nav-links.open{display:flex}.nav-links a{font-size:12px}.top-hire{display:none}.hero{padding-top:20px}.hero h2{font-size:35px}.intro{font-size:11px}.hero-art{height:320px}.portrait-halo{width:260px;height:260px;right:5%;top:30px}.portrait-ring{width:285px;height:285px;right:1%;top:17px}.portrait-card{transform:scale(.88);transform-origin:center}.label-one{right:0;top:35px}.label-two{left:0;bottom:22px}.stats{width:100%;justify-content:space-between}.stats div{min-width:0;flex:1;padding:0 10px}.stats strong{font-size:12px}.stats span{font-size:8px}.content-section{padding:65px 20px}.service-grid,.education-grid{grid-template-columns:1fr}.section-wrap h2{font-size:31px}.project-copy{padding:22px}.contact-links{gap:14px}.page-footer{padding:20px 0;flex-wrap:wrap}.page-footer>span{order:3;width:100%}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 .profile-image {
-    width: 350px;
+    width: 35
+    0px;
     height: 450px;
     border-radius: 50%;
     overflow: hidden;
@@ -393,3 +394,5 @@
         padding: 24px;
     }
 }
+
+
